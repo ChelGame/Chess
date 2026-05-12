@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Клуб четырех коней</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header class="hero" id="top">
+      <div class="container hero__inner">
+        <a class="logo" href="#top" aria-label="Клуб четырех коней">
+          <img src="assets/logo.svg" alt="" />
+          Клуб четырех&nbsp;коней
+        </a>
+
+        <div class="hero__content reveal">
+          <h1>
+            Превратите уездный город
+            <span>в столицу</span>
+            земного шара
+          </h1>
+          <p>Оплатите взнос на телеграммы для организации Международного васюкинского турнира по шахматам</p>
+          <nav class="hero__actions" aria-label="Навигация по странице">
+            <a class="button button--dark" href="#support">Поддержать шахматную мысль</a>
+            <a class="button button--light" href="#stages">Подробнее о турнире</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <div class="ticker" aria-label="Новости клуба">
+      <div class="ticker__track">
+        <span>Дело помощи утопающим — дело рук самих утопающих!</span>
+        <span>Шахматы двигают вперед не только культуру, но и экономику!</span>
+        <span>Лед тронулся, господа присяжные заседатели!</span>
+      </div>
+    </div>
+
+    <main>
+      <section class="support section" id="support">
+        <div class="container support__top reveal">
+          <h2>
+            Чтобы поддержать Международный васюкинский турнир, посетите лекцию на тему:
+            <strong>«Плодотворная дебютная идея»</strong>
+          </h2>
+          <h2 class="reveal-mobile">
+            Чтобы поддержать Международный васюкинский турнир
+          </h2>
+          <img src="assets/lecture.png" alt="Игроки за шахматной доской" />
+          <h2 class="reveal-mobile">Посетите лекцию на тему:
+            <strong>«Плодотворная дебютная идея»</strong></h2>
+        </div>
+
+        <div class="container support__bottom reveal">
+          <div class="support__image" aria-label="Шахматист за доской и турнирный взнос">
+            <img class="support__main" src="assets/man.jpg" alt="" />
+          </div>
+          <div>
+            <h2>
+              И сеанс
+              <strong>одновременной игры в шахматы на 160 досках</strong>
+              гроссмейстера О. Бендера
+            </h2>
+            <dl class="details">
+              <div>
+                <dt>Место проведения:</dt>
+                <dd>Клуб «Картонажник»</dd>
+              </div>
+              <div>
+                <dt>Дата и время мероприятия:</dt>
+                <dd>22 июня 1927 г. в 18:00</dd>
+              </div>
+              <div>
+                <dt>Стоимость входных билетов:</dt>
+                <dd>20 коп.</dd>
+              </div>
+              <div>
+                <dt>Плата за игру:</dt>
+                <dd>50 коп.</dd>
+              </div>
+              <div>
+                <dt>Взнос на телеграммы:</dt>
+                <dd><s>100 руб.</s> <b>21 руб. 16 коп.</b></dd>
+              </div>
+            </dl>
+            <p class="note">По всем вопросам обращаться в администрацию к К. Михельсону</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="stages section" id="stages">
+        <div class="container reveal">
+          <div class="section-heading">
+            <h2>Этапы преображения Васюков</h2>
+            <p>Будущие источники обогащения васюкинцев</p>
+          </div>
+
+          <div class="stages__viewport">
+            <ol class="stages__grid">
+              <li class="stage-slide">
+                <article class="stage-card"><span>Строительство железнодорожной магистрали Москва-Васюки</span></article>
+                <article class="stage-card"><span>Открытие фешенебельной гостиницы «Проходная пешка» и других небоскребов</span></article>
+              </li>
+              <li class="stage-slide">
+                <article class="stage-card stage-card--tall"><span>Поднятие сельского хозяйства в радиусе на тысячу километров: производство овощей, фруктов, икры, шоколадных конфет</span></article>
+              </li>
+              <li class="stage-slide">
+                <article class="stage-card"><span>Строительство дворца для турнира</span></article>
+                <article class="stage-card"><span>Размещение гаражей для гостевого автотранспорта</span></article>
+              </li>
+              <li class="stage-slide">
+                <article class="stage-card"><span>Постройка сверхмощной радиостанции для передачи всему миру сенсационных результатов</span></article>
+              </li>
+              <li class="stage-slide">
+                <article class="stage-card stage-card--wide"><span>Создание аэропорта «Большие Васюки» с регулярным отправлением почтовых самолетов и дирижаблей во все концы света, включая Лос-Анджелес и Мельбурн</span></article>
+              </li>
+            </ol>
+            <img src="./assets/plane.png" class="stage-plane" alt="Plane"/>
+          </div>
+
+          <div class="slider-controls stages__controls" aria-label="Управление этапами">
+            <button class="round-button" type="button" data-stage-prev aria-label="Предыдущие этапы">‹</button>
+            <div class="dots" data-stage-dots aria-hidden="true"></div>
+            <button class="round-button" type="button" data-stage-next aria-label="Следующие этапы">›</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="players section" id="players">
+        <div class="container reveal">
+          <div class="players__header">
+            <h2>Участники турнира</h2>
+            <div class="slider-controls" aria-label="Управление участниками">
+              <button class="round-button" type="button" data-player-prev aria-label="Предыдущие участники">‹</button>
+              <span class="counter" data-player-counter>1 / 6</span>
+              <button class="round-button" type="button" data-player-next aria-label="Следующие участники">›</button>
+            </div>
+          </div>
+
+          <div class="players__viewport">
+            <ul class="players__track">
+              <li class="player-card">
+                <img src="assets/player-1.png" alt="Хозе-Рауль Капабланка" />
+                <h3>Хозе-Рауль Капабланка</h3>
+                <p>Чемпион мира по шахматам</p>
+                <a href="#support">Подробнее</a>
+              </li>
+              <li class="player-card">
+                <img src="assets/player-2.png" alt="Эммануил Ласкер" />
+                <h3>Эммануил Ласкер</h3>
+                <p>Чемпион мира по шахматам</p>
+                <a href="#support">Подробнее</a>
+              </li>
+              <li class="player-card">
+                <img src="assets/player-3.png" alt="Александр Алехин" />
+                <h3>Александр Алехин</h3>
+                <p>Чемпион мира по шахматам</p>
+                <a href="#support">Подробнее</a>
+              </li>
+              <li class="player-card">
+                <img src="assets/player-4.png" alt="Арон Нимцович" />
+                <h3>Арон Нимцович</h3>
+                <p>Чемпион мира по шахматам</p>
+                <a href="#support">Подробнее</a>
+              </li>
+              <li class="player-card">
+                <img src="assets/player-5.png" alt="Рихард Рети" />
+                <h3>Рихард Рети</h3>
+                <p>Чемпион мира по шахматам</p>
+                <a href="#support">Подробнее</a>
+              </li>
+              <li class="player-card">
+                <img src="assets/player-6.png" alt="Остап Бендер" />
+                <h3>Остап Бендер</h3>
+                <p>Гроссмейстер</p>
+                <a href="#support">Подробнее</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="ticker" aria-label="Новости клуба">
+      <div class="ticker__track">
+        <span>Дело помощи утопающим — дело рук самих утопающих!</span>
+        <span>Шахматы двигают вперед не только культуру, но и экономику!</span>
+        <span>Лед тронулся, господа присяжные заседатели!</span>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="container">
+        <p>Все персонажи, события и цитаты являются вымышленными и не принадлежат создателям сайта. С подробностями можно познакомиться в главе XXXIV романа Ильи Ильфа и Евгения Петрова «Двенадцать стульев».</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
